@@ -1,39 +1,33 @@
-# Hi, I'm Kunal Goyal 👋
+<p>
+  <a href="https://github.com/kunalgoyal0601">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208341564%3Fv%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F208341564%3Fv%3D4&amp;mode=light" alt="kunalgoyal0601 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-🎓 MSc student in **Big Data Analytics**  
-💻 Interested in **Data Science, Machine Learning, Big Data, and AI**
+<p>
+  <a href="https://github.com/kunalgoyal0601"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@kunalgoyal0601" height="32"></picture></a>
+  <a href="https://github.com/KunalGoyal0601/Nifty50-bootstrapping"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Nifty50-bootstrapping&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=Nifty50-bootstrapping&amp;mode=light" alt="Nifty50-bootstrapping" height="32"></picture></a>
+  <a href="https://github.com/kunalgoyal0601?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-I use this GitHub profile to document projects, practice technical skills, and build practical data-focused applications.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-## 🔍 Featured Projects
+<p>
+  <a href="https://github.com/KunalGoyal0601/Nifty50-bootstrapping"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=0&amp;r=Nifty50-bootstrapping&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=0&amp;r=Nifty50-bootstrapping&amp;mode=light" alt="Nifty50-bootstrapping" width="49%"></picture></a>&nbsp;<a href="https://github.com/KunalGoyal0601/job-recommendation-system"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=1&amp;r=job-recommendation-system&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=1&amp;r=job-recommendation-system&amp;mode=light" alt="job-recommendation-system" width="49%"></picture></a>
+</p>
 
-| Project | What it explores |
-|---|---|
-| [MCQ Generator](https://github.com/KunalGoyal0601/mcqgen) | A prototype for generating multiple-choice questions with Python and language-model tooling. |
-| [NIFTY 50 Bootstrapping](https://github.com/KunalGoyal0601/Nifty50-bootstrapping) | Statistical resampling and analysis of NIFTY 50 data. |
-| [Data Analysis Project](https://github.com/KunalGoyal0601/beginner-data-analysis-project) | A beginner-friendly data analysis project. |
-| [Kaggle Submissions](https://github.com/KunalGoyal0601/Kaggle-submission-) | A collection of Kaggle-related work and submissions. |
-| [Big Data Analytics Coursework](https://github.com/KunalGoyal0601/BDA) | Coursework and practice across data and machine-learning topics. |
-| [Project Collection](https://github.com/KunalGoyal0601/Projects) | A collection of practical projects, including a resume-based job recommendation system. |
+<p>
+  <a href="https://github.com/KunalGoyal0601/BDA"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=2&amp;r=BDA&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=2&amp;r=BDA&amp;mode=light" alt="BDA" width="49%"></picture></a>&nbsp;<a href="https://github.com/KunalGoyal0601/graph-neural-network"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=3&amp;r=graph-neural-network&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;i=3&amp;r=graph-neural-network&amp;mode=light" alt="graph-neural-network" width="49%"></picture></a>
+</p>
 
-## 🧰 Areas I'm Learning and Practising
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-- Python and data analysis
-- Machine learning and NLP
-- Big data technologies
-- SQL and data engineering
-- Generative AI and LLM-based applications
+<p>
+  <a href="https://github.com/kunalgoyal0601"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=kunalgoyal0601&amp;skin=blueprint-cad&amp;mode=light" alt="kunalgoyal0601's contribution space shooter" width="100%"></picture></a>
+</p>
 
-## 🌱 Current Focus
-
-- Improving project structure, documentation, and reproducibility
-- Building practical projects that connect data analytics with machine learning
-- Learning by implementing, testing, and documenting
-
-## 🤝 Connect
-
-Explore my repositories and follow along as I continue learning and building.
-
----
-
-<sub>Projects are works in progress where noted. Please check each repository's README for setup instructions and current limitations.</sub>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kunalgoyal0601">GitSkins</a></sub>
